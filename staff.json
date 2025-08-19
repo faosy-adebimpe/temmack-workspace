@@ -1,0 +1,79 @@
+[
+    {
+        "id": 1,
+        "name": "Karimatu Muhammad",
+        "role": "Senior Brand Strategist",
+        "team": "UI/UX Design",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560495/1755534020172_bkqgnh.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Dennis Doka",
+        "role": "Senior Social Media Strategist",
+        "team": "Social Media",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560514/1755534020130_uu4skf.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Adeoye Adetoyi",
+        "role": "Digital Marketer",
+        "team": "",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560512/1755534020089_xvpgyq.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Amarachi Nwosu",
+        "role": "Senior Brand Strategist",
+        "team": "UI/UX Design",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560507/1755534020036_bf03kd.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Vitalis Kalu",
+        "role": "Software Developer",
+        "team": "Front-end",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560506/1755534019981_txntxp.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Bolaji Titilope",
+        "role": "Executive Assistant",
+        "team": "PR",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560502/1755534019936_vocfgg.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Stephen Onajite",
+        "role": "Digital Strategist",
+        "team": "Founder",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560502/1755534019882_nclbl2.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Faosy Adebimpe",
+        "role": "Senior Software Developer",
+        "team": "Front-end",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560495/1755534019592_soinsu.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Yusuf Mahmud",
+        "role": "Social Media Strategist",
+        "team": "Social Media",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560501/1755534019778_tod7on.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Adenike Abiodun",
+        "role": "Software DevOps & PM",
+        "team": "CI/CD Pipeline",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560497/1755534019734_huienw.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Michael Onyekwere",
+        "role": "Content Strategist",
+        "team": "UX Copywriter",
+        "imageUrl": "https://res.cloudinary.com/dzqupcfv6/image/upload/v1755560495/1755534020172_bkqgnh.jpg"
+    }
+]
